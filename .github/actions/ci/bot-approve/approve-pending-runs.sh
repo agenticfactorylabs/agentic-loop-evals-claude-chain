@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/ci/bot-approve/approve-pending-runs.sh. Profile digest: 13a9bbf7a1bd. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/ci/bot-approve/approve-pending-runs.sh. Profile digest: d2b0aa4c080b. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Approve every workflow run waiting for approval on a bot pull request's branch (the router's
 # bot-approve job).
