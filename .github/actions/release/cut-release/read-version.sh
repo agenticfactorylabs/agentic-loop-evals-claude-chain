@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/release/cut-release/read-version.sh. Profile digest: 13a9bbf7a1bd. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/release/cut-release/read-version.sh. Profile digest: d2b0aa4c080b. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The current version, read from the source the profile names (FR-016). Sourced by the release
 # worker's context step and its bump step, so the two cannot read it differently.
