@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/gate/merge-gate/decide-gate-actions.sh. Profile digest: 3ae676f6699f. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/gate/merge-gate/decide-gate-actions.sh. Profile digest: 9e1162b715c2. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # What the merge gate's conclude job does with a verdict, decided in one place (FR-175).
 #
