@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/audit/mark-audited/mark-audited.sh. Profile digest: 9e1162b715c2. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/audit/mark-audited/mark-audited.sh. Profile digest: 931084d5aab0. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Stamp an audit report with the commit it read (feature 015 FR-037): `<!-- audited-at: <sha> -->`
 # on a line of its own at the end of the body. The code and the documentation audits' conclude jobs
